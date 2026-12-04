@@ -915,3 +915,7 @@ timestamp,manager,player_name,player_id,from,to,movement,roster_id
 2026-12-03 11:29:36 AM EST,Skozilla,Colston Loveland,12517,FLEX,BENCH,BENCHED,8
 2026-12-03 11:29:36 AM EST,Skozilla,Kirk Cousins,1166,SUPER_FLEX,QB,SLOT_CHANGE,8
 2026-12-03 11:29:36 AM EST,Skozilla,Tee Higgins,6801,BENCH,WR,STARTED,8
+2026-12-04 03:59:06 AM EST,CaptainWham,Matthew Stafford,421,SUPER_FLEX,BENCH,BENCHED,2
+2026-12-04 03:59:06 AM EST,CaptainWham,Kyle Pitts Sr.,7553,BENCH,TE,STARTED,2
+2026-12-04 03:59:06 AM EST,CaptainWham,Hunter Henry,3214,TE,BENCH,BENCHED,2
+2026-12-04 03:59:06 AM EST,CaptainWham,Baker Mayfield,4892,BENCH,SUPER_FLEX,STARTED,2
