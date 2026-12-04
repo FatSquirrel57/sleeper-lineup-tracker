@@ -919,3 +919,6 @@ timestamp,manager,player_name,player_id,from,to,movement,roster_id
 2026-12-04 03:59:06 AM EST,CaptainWham,Kyle Pitts Sr.,7553,BENCH,TE,STARTED,2
 2026-12-04 03:59:06 AM EST,CaptainWham,Hunter Henry,3214,TE,BENCH,BENCHED,2
 2026-12-04 03:59:06 AM EST,CaptainWham,Baker Mayfield,4892,BENCH,SUPER_FLEX,STARTED,2
+2026-12-04 12:51:57 PM EST,duncanMcnamara,Woody Marks,12474,BENCH,FLEX,STARTED,9
+2026-12-04 12:51:57 PM EST,duncanMcnamara,Makai Lemon,13294,FLEX,WR,SLOT_CHANGE,9
+2026-12-04 12:51:57 PM EST,duncanMcnamara,Chimere Dike,12540,WR,BENCH,BENCHED,9
