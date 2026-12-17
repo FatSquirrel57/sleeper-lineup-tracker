@@ -1037,3 +1037,7 @@ timestamp,manager,player_name,player_id,from,to,movement,roster_id
 2026-12-16 02:58:01 PM EST,duncanMcnamara,Cam Skattebo,12481,BENCH,RB,STARTED,9
 2026-12-16 02:58:01 PM EST,duncanMcnamara,Mason Taylor,12498,BENCH,FLEX,STARTED,9
 2026-12-16 02:58:01 PM EST,duncanMcnamara,Makai Lemon,13294,WR,BENCH,BENCHED,9
+2026-12-17 09:32:19 AM EST,CaptainWham,Khalil Shakir,8134,FLEX,BENCH,BENCHED,2
+2026-12-17 09:32:19 AM EST,CaptainWham,Sean Tucker,9506,BENCH,FLEX,STARTED,2
+2026-12-17 09:32:19 AM EST,Bobrasaka,Andy Dalton,829,BENCH,SUPER_FLEX,STARTED,4
+2026-12-17 09:32:19 AM EST,Bobrasaka,Trevor Lawrence,7523,SUPER_FLEX,BENCH,BENCHED,4
