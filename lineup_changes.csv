@@ -1048,3 +1048,5 @@ timestamp,manager,player_name,player_id,from,to,movement,roster_id
 2026-12-18 02:06:26 PM EST,duncanMcnamara,Raheim Sanders,12472,BENCH,FLEX,STARTED,9
 2026-12-18 02:06:26 PM EST,duncanMcnamara,Mason Taylor,12498,FLEX,BENCH,BENCHED,9
 2026-12-18 05:43:10 PM EST,Anakingrownup,Mike Gesicki,4993,TE,BENCH,BENCHED,3
+2026-12-19 06:23:06 PM EST,duncanMcnamara,Woody Marks,12474,RB,FLEX,SLOT_CHANGE,9
+2026-12-19 06:23:06 PM EST,duncanMcnamara,Raheim Sanders,12472,FLEX,RB,SLOT_CHANGE,9
