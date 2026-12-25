@@ -1118,3 +1118,5 @@ timestamp,manager,player_name,player_id,from,to,movement,roster_id
 2026-12-24 03:51:46 PM EST,duncanMcnamara,Cam Skattebo,12481,RB,FLEX,SLOT_CHANGE,9
 2026-12-24 03:51:46 PM EST,duncanMcnamara,Emanuel Wilson,11435,FLEX,RB,SLOT_CHANGE,9
 2026-12-24 03:51:46 PM EST,duncanMcnamara,Konata Mumpfield,12718,FLEX,WR,SLOT_CHANGE,9
+2026-12-24 07:56:35 PM EST,CaptainWham,Bo Nix,11563,BENCH,QB,STARTED,2
+2026-12-24 07:56:35 PM EST,CaptainWham,Matthew Stafford,421,QB,BENCH,BENCHED,2
