@@ -1139,3 +1139,6 @@ timestamp,manager,player_name,player_id,from,to,movement,roster_id
 2026-12-25 07:29:19 PM EST,Skozilla,Tyler Allgeier,8132,FLEX,BENCH,BENCHED,8
 2026-12-27 02:14:36 PM EST,duncanMcnamara,Ollie Gordon II,12495,BENCH,FLEX,STARTED,9
 2026-12-27 02:14:36 PM EST,duncanMcnamara,Cam Skattebo,12481,FLEX,BENCH,BENCHED,9
+2026-12-30 10:00:25 AM EST,Bobrasaka,Blake Corum,11586,FLEX,RB,SLOT_CHANGE,4
+2026-12-30 10:00:25 AM EST,Bobrasaka,Kyle Monangai,12534,RB,BENCH,BENCHED,4
+2026-12-30 10:00:25 AM EST,Bobrasaka,Drake London,8112,BENCH,FLEX,STARTED,4
