@@ -1146,3 +1146,5 @@ timestamp,manager,player_name,player_id,from,to,movement,roster_id
 2026-12-30 04:13:14 PM EST,Bobrasaka,Kyren Williams,8150,BENCH,FLEX,STARTED,4
 2026-12-30 04:13:14 PM EST,duncanMcnamara,Cam Skattebo,12481,BENCH,RB,STARTED,9
 2026-12-30 04:13:14 PM EST,duncanMcnamara,Emanuel Wilson,11435,RB,BENCH,BENCHED,9
+2026-12-31 11:45:03 AM EST,Bobrasaka,Harrison Wallace III,13670,WR,FLEX,SLOT_CHANGE,4
+2026-12-31 11:45:03 AM EST,Bobrasaka,Drake London,8112,FLEX,WR,SLOT_CHANGE,4
