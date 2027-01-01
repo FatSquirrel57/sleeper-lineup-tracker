@@ -1158,3 +1158,5 @@ timestamp,manager,player_name,player_id,from,to,movement,roster_id
 2026-12-31 09:54:09 PM EST,Bobrasaka,Kaelon Black,13414,BENCH,RB,STARTED,4
 2026-12-31 09:54:09 PM EST,Bobrasaka,RJ Harvey,12489,RB,FLEX,SLOT_CHANGE,4
 2026-12-31 09:54:09 PM EST,Bobrasaka,Harrison Wallace III,13670,FLEX,BENCH,BENCHED,4
+2027-01-01 01:31:07 PM EST,Bobrasaka,Harrison Wallace III,13670,BENCH,FLEX,STARTED,4
+2027-01-01 01:31:07 PM EST,Bobrasaka,Kyren Williams,8150,FLEX,BENCH,BENCHED,4
